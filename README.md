@@ -15,7 +15,7 @@ Passionate about building scalable, high-performance web applications with moder
 * 🚀 Experienced in developing REST APIs, authentication, real-time applications, and scalable backend services
 * ☁️ Hands-on experience with **AWS Lambda**, **WebSockets**, **CI/CD**, and cloud-based deployments
 * 🌱 Currently exploring **System Design, Microservices, Kubernetes, and Cloud Architecture**
-* 📫 **Email:** **[mayurbhaliya32@gmail.com](mailto:mayurbhaliya32@gmail.com)**
+* 📫 **Email:** [mayurbhaliya32@gmail.com](mailto:mayurbhaliya32@gmail.com)
 
 ---
 
@@ -24,7 +24,7 @@ Passionate about building scalable, high-performance web applications with moder
 ### Frontend
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,bootstrap,redux,materialui" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,bootstrap,redux,materialui" />
 </p>
 
 **Also Worked With**
@@ -43,7 +43,7 @@ Passionate about building scalable, high-performance web applications with moder
 ### Backend
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=go,nodejs" />
+  <img src="https://skillicons.dev/icons?i=go,nodejs,aws" />
 </p>
 
 * REST APIs
@@ -57,7 +57,7 @@ Passionate about building scalable, high-performance web applications with moder
 ### Database
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=postgres,mysql" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
 </p>
 
 ---
@@ -65,7 +65,7 @@ Passionate about building scalable, high-performance web applications with moder
 ### DevOps & Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,postman,vscode,figma,aws" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,postman,vscode,figma" />
 </p>
 
 ---
@@ -84,9 +84,9 @@ Passionate about building scalable, high-performance web applications with moder
 
 ---
 
-# 🚀 Professional Projects
+## 🚀 Professional Projects
 
-## 🚀 Zervio Platform
+### 🚀 Zervio Platform
 
 **Tech Stack:** React 18, Redux Toolkit, React Router, Tailwind CSS, Framer Motion, Axios, WebSockets, Recharts, ApexCharts
 
@@ -97,7 +97,7 @@ Passionate about building scalable, high-performance web applications with moder
 
 ---
 
-## 💼 Paradigm Development (V2)
+### 💼 Paradigm Development (V2)
 
 **Tech Stack:** React, Go, PostgreSQL, AWS Lambda, REST APIs, Slack Webhooks
 
@@ -109,7 +109,7 @@ Passionate about building scalable, high-performance web applications with moder
 
 ---
 
-## 🏥 Nova-Vet (Baracoda)
+### 🏥 Nova-Vet (Baracoda)
 
 **Tech Stack:** Next.js, React Query, TypeScript, Tailwind CSS, Material UI, Socket.IO, Zod, Axios, GitHub Actions
 
@@ -120,7 +120,7 @@ Passionate about building scalable, high-performance web applications with moder
 
 ---
 
-## 🌍 Aquaint
+### 🌍 Aquaint
 
 **Tech Stack:** React.js, Redux, Tailwind CSS, Axios, GitHub Actions
 
@@ -134,12 +134,12 @@ Passionate about building scalable, high-performance web applications with moder
 ## 📊 GitHub Stats
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mayur172002&show_icons=true&theme=tokyonight" />
-<img height="170" src="https://streak-stats.demolab.com?user=Mayur172002&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Mayur172002&show_icons=true&theme=tokyonight" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Mayur172002&theme=tokyonight" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mayur172002&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mayur172002&layout=compact&theme=tokyonight" />
 </p>
 
 ---
@@ -183,26 +183,22 @@ Passionate about building scalable, high-performance web applications with moder
 ## 📫 Connect With Me
 
 <p align="left">
-
-<a href="mailto:mayurbhaliya32@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" />
-</a>
-
-<a href="https://github.com/Mayur172002">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
+  <a href="mailto:mayurbhaliya32@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Mayur172002">
+    <img src="https://skillicons.dev/icons?i=github" />
+  </a>
+  &nbsp;
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
 </p>
 
 ---
 
 <p align="center">
-⭐ Thanks for visiting my profile!
-
-🚀 Always open to collaborating on innovative Full Stack projects and building impactful digital experiences.
-
+  ⭐ Thanks for visiting my profile!<br><br>
+  🚀 Always open to collaborating on innovative Full Stack projects and building impactful digital experiences.
 </p>
