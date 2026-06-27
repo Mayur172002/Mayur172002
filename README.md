@@ -149,6 +149,7 @@ Passionate about building scalable, high-performance web applications with moder
 * Full Stack Development
 * React.js
 * Next.js
+* Vite.js
 * TypeScript
 * Go (Golang)
 * Redux Toolkit
@@ -158,9 +159,11 @@ Passionate about building scalable, high-performance web applications with moder
 * WebSockets
 * Socket.IO
 * Tailwind CSS
+* Recharts
 * Authentication & Authorization
 * Responsive Web Design
 * Performance Optimization
+* Jest
 * CI/CD
 * Git & GitHub
 
